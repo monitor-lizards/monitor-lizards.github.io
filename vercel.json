@@ -7,22 +7,22 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/home",
+      "source": "/home/",
       "destination": "/",
       "permanent": true
     },
     {
-      "source": "/about",
+      "source": "/about/",
       "destination": "/#studio",
       "permanent": true
     },
     {
-      "source": "/contact",
+      "source": "/contact/",
       "destination": "/#contact",
       "permanent": true
     },
     {
-      "source": "/portfolio",
+      "source": "/portfolio/",
       "destination": "/projects/",
       "permanent": true
     }
