@@ -1,0 +1,312 @@
+.boat-page {
+  --boat-title: "Pryvid Sans", Arial, sans-serif;
+  --boat-body: "Robochyi Sans", Arial, sans-serif;
+  --boat-cream: #f5efd8;
+  --boat-violet: #9145a0;
+  --boat-quiet: #b3b0aa;
+  background: #000;
+  color: var(--ink, #efeee9);
+  font-family: var(--boat-body);
+}
+
+.boat-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.64fr) minmax(0, 1fr);
+  gap: clamp(30px, 4.4vw, 88px);
+  padding-block: clamp(22px, 3.2vw, 56px) clamp(52px, 7vw, 116px);
+}
+
+.boat-scene {
+  position: relative;
+  isolation: isolate;
+  align-self: stretch;
+  min-height: clamp(375px, 35vw, 595px);
+  background: #2c1519;
+}
+
+.boat-scene > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.boat-scene h1 {
+  position: absolute;
+  inset-inline-start: clamp(18px, 2.1vw, 44px);
+  inset-block-end: clamp(15px, 1.7vw, 35px);
+  margin: 0;
+  color: var(--boat-cream);
+  font: 400 clamp(68px, 8.2vw, 145px)/.83 var(--boat-title);
+  letter-spacing: -.044em;
+  text-transform: uppercase;
+}
+
+.boat-scene h1 span {
+  color: var(--boat-violet);
+}
+
+.boat-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-block: 12px;
+}
+
+.boat-edition {
+  display: flex;
+  align-items: center;
+  gap: .85em;
+  margin: 0 0 clamp(20px, 2.6vw, 44px);
+  color: var(--boat-quiet);
+  font: 400 .73rem/1.45 var(--boat-body);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.boat-edition span {
+  color: #817c72;
+}
+
+.boat-tagline {
+  margin: 0;
+  font: 400 clamp(36px, 3.8vw, 69px)/.98 var(--boat-title);
+  letter-spacing: -.04em;
+}
+
+.boat-description,
+.boat-note-copy p,
+.boat-shot figcaption p {
+  margin: 0;
+  color: var(--boat-quiet);
+  font: 400 clamp(16px, 1.1vw, 19px)/1.5 var(--boat-body);
+}
+
+.boat-description {
+  max-width: 35ch;
+  margin-top: clamp(18px, 1.6vw, 28px);
+}
+
+.boat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 23px;
+  margin-top: clamp(22px, 2.4vw, 42px);
+}
+
+.boat-primary,
+.boat-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .6em;
+  width: fit-content;
+  min-height: 44px;
+  box-sizing: border-box;
+  font: 600 1rem/1.2 var(--boat-body);
+  text-decoration: none;
+}
+
+.boat-primary {
+  padding: 14px 18px;
+  border: 1px solid transparent;
+  background-color: var(--boat-cream);
+  color: #10100e;
+}
+
+.boat-primary:hover {
+  background-color: #fff;
+  color: #10100e;
+}
+
+.boat-link {
+  color: var(--ink, #efeee9);
+  text-underline-offset: .23em;
+}
+
+.boat-link:hover {
+  color: var(--boat-cream);
+  text-decoration: underline;
+}
+
+.boat-link > span,
+.boat-primary > span,
+.boat-expand {
+  font-family: Arial, sans-serif;
+}
+
+.boat-page :is(a, button):focus-visible {
+  outline: 2px solid #d5ff70;
+  outline-offset: 4px;
+}
+
+.boat-gallery,
+.boat-notes {
+  border-top: 1px solid var(--rule, #393938);
+}
+
+.boat-gallery {
+  padding-block: clamp(26px, 3.1vw, 52px) clamp(48px, 6.5vw, 104px);
+}
+
+.boat-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 22px;
+  margin-bottom: clamp(24px, 2.6vw, 42px);
+}
+
+.boat-section-head h2,
+.boat-notes h2 {
+  margin: 0;
+  font: 400 clamp(38px, 4.4vw, 78px)/1.01 var(--boat-title);
+  letter-spacing: -.047em;
+}
+
+.boat-shots,
+.boat-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.25vw, 44px);
+}
+
+.boat-shot {
+  margin: 0;
+}
+
+.boat-shot-link {
+  position: relative;
+  display: block;
+  color: var(--boat-cream);
+}
+
+.boat-shot-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.boat-expand {
+  position: absolute;
+  inset: auto 0 0 auto;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  background: #000;
+  color: var(--boat-cream);
+}
+
+.boat-shot-link:is(:hover, :focus-visible) .boat-expand {
+  background: var(--boat-cream);
+  color: #000;
+}
+
+.boat-shot figcaption {
+  margin-top: clamp(15px, 1.5vw, 24px);
+}
+
+.boat-shot h3,
+.boat-note-copy h3 {
+  margin: 0 0 8px;
+  font: 400 clamp(23px, 2vw, 33px)/1.12 var(--boat-title);
+  letter-spacing: -.025em;
+}
+
+.boat-shot figcaption p,
+.boat-note-copy p {
+  max-width: 36ch;
+}
+
+.boat-notes {
+  padding-block: clamp(30px, 4.2vw, 76px) clamp(52px, 7vw, 112px);
+}
+
+.boat-notes h2 {
+  max-width: 9ch;
+}
+
+.boat-note-copy > .boat-link {
+  margin-top: 10px;
+}
+
+.boat-note-copy strong {
+  color: var(--ink, #efeee9);
+  font-weight: 600;
+}
+
+.boat-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding-block: 18px;
+  border-top: 1px solid var(--rule, #393938);
+}
+
+@media (max-width: 800px) {
+  .boat-hero {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .boat-scene {
+    min-height: 0;
+    aspect-ratio: 1.78;
+  }
+
+  .boat-scene h1 {
+    font-size: clamp(52px, 12.4vw, 98px);
+  }
+
+  .boat-intro {
+    padding-block: 0;
+  }
+
+  .boat-edition {
+    margin-bottom: 12px;
+  }
+
+  .boat-description {
+    max-width: 45ch;
+  }
+
+  .boat-notes {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .boat-notes h2 {
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .boat-section-head {
+    display: block;
+  }
+
+  .boat-section-head .boat-link {
+    margin-top: 4px;
+  }
+
+  .boat-shots,
+  .boat-notes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (forced-colors: active) {
+  .boat-primary,
+  .boat-expand {
+    border: 1px solid ButtonText;
+  }
+}

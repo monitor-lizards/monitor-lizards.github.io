@@ -1,0 +1,8 @@
+.git
+.env*
+node_modules/
+legacy/
+dist/
+artifacts/
+.idea/
+**/.DS_Store

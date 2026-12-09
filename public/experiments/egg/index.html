@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Wake the egg. Explore Monitor Lizards’ original interactive WebGL sculpture.">
+  <title>The Egg — Monitor Lizards</title>
+  <link rel="canonical" href="https://monitorlizards.studio/experiments/egg/">
+  <meta property="og:title" content="The Egg — Monitor Lizards">
+  <meta property="og:description" content="An interactive sculpture from our studio’s original homepage.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://monitorlizards.studio/experiments/egg/">
+  <meta property="og:image" content="https://monitorlizards.studio/studio-assets/egg.webp">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="egg.css">
+  <script defer src="egg.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="/"><img src="/studio-assets/wordmark.webp" alt="Monitor Lizards" width="154" height="58"></a><a class="back" href="/projects/">All projects <span aria-hidden="true">↗</span></a></header>
+  <main>
+    <div class="intro"><h1>The Egg</h1><p>A little piece of our first homepage. Wake it up and drag to turn it in the light.</p></div>
+    <section class="stage" aria-label="Interactive egg sculpture">
+      <img class="poster" src="/studio-assets/egg.webp" alt="A dark reflective egg suspended in a grainy field of light." width="1280" height="800">
+      <div id="viewport"></div>
+      <div class="controls"><button id="power" type="button" aria-controls="viewport" hidden>Wake the egg <span aria-hidden="true">↗</span></button>
+      <span id="status" role="status">Interactive 3D with motion and occasional flashes.</span></div>
+      <noscript><p class="still">The original sculpture is shown as a still image.</p></noscript>
+    </section>
+  </main>
+</body>
+</html>

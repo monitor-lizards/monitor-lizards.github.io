@@ -1,59 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Monitor Lizards • Kyїv Based Virtual Production Studio"
-    />
-    <meta name="author" content="Monitor Lizards">
-    
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161616">
+  <meta name="color-scheme" content="dark">
+  <title>Monitor Lizards · Independent game studio in Kyiv</title>
+  <meta name="description" content="Monitor Lizards is an independent game development collective in Kyiv, Ukraine. Explore A Boat To Die, Fluid, and experiments from the studio.">
+  <link rel="canonical" href="https://monitorlizards.studio/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Monitor Lizards">
+  <meta property="og:title" content="Monitor Lizards · Independent game studio in Kyiv">
+  <meta property="og:description" content="Meet the Kyiv collective behind A Boat To Die and Fluid, and explore our games and experiments.">
+  <meta property="og:url" content="https://monitorlizards.studio/">
+  <meta property="og:image" content="https://monitorlizards.studio/studio-assets/social.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Monitor Lizards wordmark and its namesake lizard.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/studio-assets/lizard.webp" as="image" media="(min-width: 48rem)" fetchpriority="high">
+  <link rel="stylesheet" href="/studio-assets/studio.css">
+  <script src="/studio-assets/navigation.js" defer></script>
+</head>
+<body class="studio-home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header site-header--home">
+    <nav class="site-nav" aria-label="Studio">
+      <a href="/projects/">Projects</a>
+      <a href="#studio">About us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <details class="menu-disclosure">
+      <summary><span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span></summary>
+      <nav aria-label="Studio">
+        <a href="/projects/">Projects</a>
+        <a href="#studio">About us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+    <a class="mobile-projects" href="/projects/">Projects</a>
+  </header>
 
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-
-    <meta name="msapplication-TileColor" content="#da532c" />
-    <meta name="theme-color" content="#ffffff" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Monitor Lizards • Kyїv based game dev collective </title>
-  </head>
-  <body>
-    <noscript>You need to enable JavaScript to run this site.</noscript>
-    <div id="root"></div>
-    <div id="material-test-canvas" hidden>
-      <img src="" width="256" height="256"  alt='fallback image'/>
+  <main id="main" tabindex="-1">
+    <div class="home-opening">
+      <div class="hero-stage">
+        <div class="hero-portrait" aria-hidden="true"></div>
+        <h1 class="home-wordmark">
+          <span class="visually-hidden">Monitor Lizards</span>
+          <picture class="mark-monitor">
+            <source media="(max-width: 47.999rem)" srcset="/studio-assets/wordmark.webp" width="322" height="121">
+            <img src="/studio-assets/monitor.webp" width="344" height="300" alt="" fetchpriority="high">
+          </picture>
+          <span class="mark-lizards" aria-hidden="true"></span>
+        </h1>
+      </div>
+      <section class="home-intro" id="studio" aria-label="About Monitor Lizards" tabindex="-1">
+        <p id="about">Monitor Lizards is an independent game development collective based in Kyiv, Ukraine. The first lizards hatched in challenging times and took small steps. We grew strong together, and now we make the games we want to play.</p>
+        <div class="intro-actions">
+          <a class="primary-link" href="/projects/">Explore projects</a>
+          <a class="egg-control" href="/experiments/egg/">
+            <span class="egg-thumb" aria-hidden="true"><img src="/studio-assets/egg.webp" width="1280" height="800" alt=""></span>
+            <span>Explore the egg</span>
+          </a>
+        </div>
+      </section>
     </div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+    <section class="home-projects page-width" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <h2 id="work-heading">Games &amp; apps</h2>
+        <a class="line-link" href="/projects/">All projects</a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-link" href="/a-boat-to-die/" aria-labelledby="home-boat">
+            <div class="card-media">
+              <img src="/a-boat-to-die/media/sunset.webp" srcset="/a-boat-to-die/media/sunset-960.webp 960w, /a-boat-to-die/media/sunset.webp 1920w" sizes="(max-width: 47.999rem) 92vw, (max-width: 95rem) 43vw, 660px" width="1920" height="1080" loading="lazy" decoding="async" alt="The yacht’s foredeck at sunset in A Boat To Die.">
+            </div>
+            <h3 class="card-title" id="home-boat">A Boat To Die</h3>
+            <p>Keep a yacht afloat in the middle of a zombie outbreak. The co-op game is in development, and the single-player jam edition is playable on Windows.</p>
+          </a>
+        </article>
+        <article class="project-card">
+          <a class="project-link" href="/fluid/" aria-labelledby="home-fluid">
+            <div class="card-media fluid-media">
+              <img class="fluid-logo" src="/fluid/assets/fluid.svg" width="73" height="43" loading="lazy" alt="">
+              <img class="fluid-screen" src="/fluid/assets/learn.png" width="1206" height="2622" loading="lazy" decoding="async" alt="Fluid’s position-matching lesson on iPhone.">
+            </div>
+            <h3 class="card-title" id="home-fluid">Fluid</h3>
+            <p>Follow the positions. Listen for the letters. Practice working memory with a dual n-back exercise that adapts as you play.</p>
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
-  </body>
+  <footer class="site-footer page-width" id="contact" tabindex="-1">
+    <div class="footer-contact">
+      <h2>Contact</h2>
+      <a class="contact-address" href="mailto:nest@monitorlizards.studio">nest@monitorlizards.studio</a>
+    </div>
+    <nav class="outbound-links" aria-label="Find the studio">
+      <a href="https://www.fab.com/sellers/Monitor%20Lizards">Assets on Fab</a>
+      <a href="https://monitorlizards.itch.io/">itch.io</a>
+      <a href="https://www.youtube.com/channel/UCCotTqi6U3vu8QR5y6gVwtw">YouTube</a>
+      <a href="https://monitorlizard.gumroad.com/">Gumroad</a>
+    </nav>
+    <p class="copyright">© Monitor Lizards · Kyiv, Ukraine</p>
+  </footer>
+</body>
 </html>

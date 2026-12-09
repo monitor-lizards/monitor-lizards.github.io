@@ -11,6 +11,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 FLUID = ROOT / "public/fluid"
 BASE = "https://monitorlizards.studio"
+STEAM_URL = "https://store.steampowered.com/app/5523770/Fluid_Dual_NBack/"
 COPY = json.loads(Path(__file__).with_name("fluid-site-copy.json").read_text())
 ENGLISH_PAGES = ("", "guide", "research", "privacy", "support", "roadmap")
 ASSET_VERSION = "20261125"
@@ -53,14 +54,19 @@ def switcher(tag, *, landing=True):
     )
 
 
-def replace_region(html, name, value, marker):
+def replace_region(html, name, value, marker=None):
     region = f"<!-- {name} -->\n{value}\n<!-- /{name} -->"
     pattern = rf"<!-- {name} -->.*?<!-- /{name} -->"
     if re.search(pattern, html, re.S):
         return re.sub(pattern, lambda _: region, html, count=1, flags=re.S)
-    if html.count(marker) < 1:
+    if marker is None or marker not in html:
         raise ValueError(f"Unable to find insertion point for {name}")
     return html.replace(marker, region + "\n" + marker, 1)
+
+
+def wishlist_link(tag):
+    label = escape(COPY[tag]["wishlist"])
+    return f'<a class="button primary platform-status" href="{STEAM_URL}">{label}</a>'
 
 
 def motion_control(tag):
@@ -148,7 +154,7 @@ def localized_page(tag, original_svg):
 <section class="section" id="the-practice"><div class="section-head"><h2>{label['learn']}</h2><p>{label['learnIntro']}</p></div>
 <div class="utility-links"><a href="/fluid/guide/" hreflang="en">{label['guide']} ({english})</a></div></section>
 <section class="section" id="get-fluid"><div class="section-head"><h2>{label['get']}</h2></div>
-<div class="platforms"><div class="platform"><div><h3>Steam</h3><p>macOS · Windows</p></div><span class="platform-status">{label['soon']}</span></div>
+<div class="platforms"><div class="platform"><div><h3>Steam</h3><p>macOS · Windows</p></div>{wishlist_link(tag)}</div>
 <div class="platform"><div><h3>App Store</h3><p>iPhone · iPad</p></div><span class="platform-status">{label['soon']}</span></div></div></section>
 </main>
 <footer><p>© 2026 Monitor Lizards</p><nav>{mixed_links}</nav></footer>
@@ -179,6 +185,7 @@ def main():
             html = re.sub(r'<button\b[^>]*\bdata-motion-toggle\b[^>]*>.*?</button>',
                           lambda _: motion_control("en"), html, count=1)
             html = replace_region(html, "fluid-alternate-links", alternates(), "</head>")
+            html = replace_region(html, "fluid-steam-wishlist", wishlist_link("en"))
         html = replace_region(
             html, "fluid-language-switch", switcher("en", landing=not page), "</header>"
         )
