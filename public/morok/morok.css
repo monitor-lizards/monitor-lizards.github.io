@@ -1,0 +1,25 @@
+.morok-opening,
+.morok-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 6rem);
+}
+.morok-opening { padding-block: clamp(3rem, 7vw, 7rem); }
+.morok h1, .morok main h2 { font: 400 clamp(2rem, 5vw, 5rem)/1 var(--display); margin: 0; }
+.morok h1 { font-size: clamp(4rem, 8vw, 8rem); margin-block: .4rem 1.2rem; }
+.morok-copy > p:not(.morok-edition) { font-size: clamp(1.1rem, 1.6vw, 1.55rem); max-width: 36ch; }
+.morok-edition, .morok figcaption, .morok-credit { color: var(--muted); }
+.morok-map, .morok-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.morok-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .7rem 1.3rem; margin-top: 2rem; }
+.morok-worlds, .morok-controls { border-top: 1px solid var(--rule); padding-block: clamp(2rem, 5vw, 5rem); }
+.morok-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; margin-top: 2rem; }
+.morok figure, .morok dl, .morok dd { margin: 0; }
+.morok-pair img { aspect-ratio: 16 / 10; object-fit: contain; }
+.morok figcaption { margin-top: .6rem; }
+.morok dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .6rem 1rem; }
+.morok dt { color: var(--muted); }
+.morok-credit { max-width: 64ch; font-size: .88rem; padding-bottom: 3rem; }
+@media (max-width: 47.999rem) {
+  .morok-opening, .morok-pair, .morok-controls { grid-template-columns: minmax(0,1fr); }
+}
