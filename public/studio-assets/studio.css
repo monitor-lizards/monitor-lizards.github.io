@@ -195,27 +195,46 @@ footer[tabindex="-1"]:focus {
 }
 
 .home-opening {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
   background: #161616 url("/studio-assets/grain.webp") repeat;
 }
 
 .hero-stage {
   position: relative;
-  width: min(100%, 100rem);
-  aspect-ratio: 1440 / 942;
-  margin-inline: auto;
+  min-height: 22rem;
+  flex: 1 0 auto;
   overflow: hidden;
 }
 
-/* The artwork positions follow the original 1440px composition. */
+/* Scale the portrait and split wordmark together in the original Figma proportions. */
+.hero-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 100%;
+  max-height: min(65.4167vw, 65.4167rem);
+  aspect-ratio: 1440 / 942;
+  transform: translate(-50%, -50%);
+}
+
 .hero-portrait {
+  display: block;
   position: absolute;
   top: 4.14%;
   left: 14.236%;
   width: 66.806%;
-  aspect-ratio: 2885 / 2882;
-  background: url("/studio-assets/lizard.webp") center / contain no-repeat;
+  aspect-ratio: 1650 / 1648;
   -webkit-mask-image: linear-gradient(to bottom, rgb(0 0 0 / 89%), transparent);
   mask-image: linear-gradient(to bottom, rgb(0 0 0 / 89%), transparent);
+}
+
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .home-wordmark {
@@ -250,7 +269,7 @@ footer[tabindex="-1"]:focus {
 }
 
 .home-intro {
-  padding: .2rem var(--gutter) clamp(3.5rem, 6.5vw, 7rem);
+  padding: .4rem var(--gutter) max(1.5rem, 3svh, env(safe-area-inset-bottom));
   text-align: center;
 }
 
@@ -262,13 +281,45 @@ footer[tabindex="-1"]:focus {
   text-wrap: pretty;
 }
 
+.studio-channels {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .35rem clamp(.35rem, 1.8vw, 1.6rem);
+  margin: clamp(.9rem, 2.3svh, 2rem) auto 0;
+}
+
+.studio-channels a {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: .25rem;
+  min-width: 3.2rem;
+  min-height: 3rem;
+  color: var(--ink);
+  font-size: .75rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.studio-channels svg {
+  width: 1.55rem;
+  height: 1.55rem;
+}
+
+.studio-channels a:hover span,
+.studio-channels a:focus-visible span {
+  text-decoration: underline;
+}
+
 .intro-actions {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
   gap: .4rem 1.75rem;
-  margin-top: clamp(1.65rem, 3.7vw, 3.5rem);
+  margin-top: clamp(.7rem, 1.8svh, 1.4rem);
 }
 
 .primary-link,
@@ -626,42 +677,60 @@ footer[tabindex="-1"]:focus {
   }
 
   .hero-stage {
+    min-height: clamp(13.5rem, 66vw, 24rem);
+  }
+
+  .hero-canvas {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    max-height: none;
+    transform: none;
+  }
+
+  .hero-portrait {
+    top: 2.85rem;
+    bottom: 0;
+    left: 0;
     width: 100%;
     aspect-ratio: auto;
-    padding-top: clamp(4.7rem, 22.13vw, 6.75rem);
+    -webkit-mask-image: linear-gradient(to bottom, #000 25%, rgb(0 0 0 / 72%) 62%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 25%, rgb(0 0 0 / 72%) 62%, transparent 100%);
   }
 
-  .hero-portrait,
+  .mark-monitor {
+    top: auto;
+    bottom: 6%;
+    left: 50%;
+    width: min(85.87%, 30rem);
+    transform: translateX(-50%);
+  }
+
   .mark-lizards {
     display: none;
-    background-image: none;
-  }
-
-  .home-wordmark,
-  .mark-monitor {
-    position: static;
-  }
-
-  .mark-monitor {
-    width: min(85.87%, 30rem);
-    margin-inline: auto;
   }
 
   .home-intro {
-    padding: clamp(2.5rem, 12.8vw, 4.5rem) var(--gutter) 3.5rem;
-    text-align: left;
+    padding: .45rem var(--gutter) max(1.25rem, 3svh, env(safe-area-inset-bottom));
   }
 
   .home-intro p {
     max-width: 34rem;
     font-size: 1rem;
     line-height: 1.46;
+    text-align: left;
+  }
+
+  .studio-channels {
+    column-gap: clamp(.25rem, 1.5vw, .85rem);
+  }
+
+  .studio-channels a {
+    min-width: 3rem;
   }
 
   .intro-actions {
-    justify-content: flex-start;
-    max-width: 34rem;
-    margin-inline: auto;
     gap: .45rem 1rem;
   }
 

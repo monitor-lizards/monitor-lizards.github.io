@@ -20,7 +20,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/studio-assets/lizard.webp" as="image" media="(min-width: 48rem)" fetchpriority="high">
   <link rel="stylesheet" href="/studio-assets/studio.css">
   <script src="/studio-assets/navigation.js" defer></script>
 </head>
@@ -46,18 +45,45 @@
   <main id="main" tabindex="-1">
     <div class="home-opening">
       <div class="hero-stage">
-        <div class="hero-portrait" aria-hidden="true"></div>
-        <h1 class="home-wordmark">
-          <span class="visually-hidden">Monitor Lizards</span>
-          <picture class="mark-monitor">
-            <source media="(max-width: 47.999rem)" srcset="/studio-assets/wordmark.webp" width="322" height="121">
-            <img src="/studio-assets/monitor.webp" width="344" height="300" alt="" fetchpriority="high">
+        <div class="hero-canvas">
+          <picture class="hero-portrait" aria-hidden="true">
+            <source media="(max-width: 47.999rem)" srcset="/studio-assets/lizard-phone.webp">
+            <img src="/studio-assets/lizard.webp" width="1650" height="1648" fetchpriority="high" alt="">
           </picture>
-          <span class="mark-lizards" aria-hidden="true"></span>
-        </h1>
+          <h1 class="home-wordmark">
+            <span class="visually-hidden">Monitor Lizards</span>
+            <picture class="mark-monitor">
+              <source media="(max-width: 47.999rem)" srcset="/studio-assets/wordmark.webp" width="322" height="121">
+              <img src="/studio-assets/monitor.webp" width="344" height="300" alt="" fetchpriority="high">
+            </picture>
+            <span class="mark-lizards" aria-hidden="true"></span>
+          </h1>
+        </div>
       </div>
       <section class="home-intro" id="studio" aria-label="About Monitor Lizards" tabindex="-1">
         <p id="about">Monitor Lizards is an independent game development collective based in Kyiv, Ukraine. The first lizards hatched in challenging times and took small steps. We grew strong together, and now we make the games we want to play.</p>
+        <nav class="studio-channels" aria-label="Studio channels">
+          <a href="mailto:nest@monitorlizards.studio">
+            <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"/></svg>
+            <span>Email</span>
+          </a>
+          <a href="https://www.fab.com/sellers/Monitor%20Lizards">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0a12 12 0 1012 12A12 12 0 0012 0zm0 23.52A11.52 11.52 0 1123.52 12 11.52 11.52 0 0112 23.52zm7.13-9.791c-.206.997-1.126 3.557-4.06 4.942l-1.179-1.325-1.988 2a7.338 7.338 0 01-5.804-2.978 2.859 2.859 0 00.65.123c.326.006.678-.114.678-.66v-5.394a.89.89 0 00-1.116-.89c-.92.212-1.656 2.509-1.656 2.509a7.304 7.304 0 012.528-5.597 7.408 7.408 0 013.73-1.721c-1.006.573-1.57 1.507-1.57 2.29 0 1.262.76 1.109.984.923v7.28a1.157 1.157 0 00.148.256 1.075 1.075 0 00.88.445c.76 0 1.747-.868 1.747-.868V9.172c0-.6-.452-1.324-.905-1.572 0 0 .838-.149 1.484.346a5.537 5.537 0 01.387-.425c1.508-1.48 2.929-1.902 4.112-2.112 0 0-2.151 1.69-2.151 3.96 0 1.687.043 5.801.043 5.801.799.771 1.986-.342 3.059-1.441Z"/></svg>
+            <span>Epic / Fab</span>
+          </a>
+          <a href="https://monitorlizard.gumroad.com/">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M15.826 15.069a1.018 1.018 0 1 1-.001 2.036 1.018 1.018 0 0 1 0-2.036zM21.327 1.11a1.018 1.018 0 1 1 .001 2.036 1.018 1.018 0 0 1 0-2.036zM3.322 3.107h16.116a2.13 2.13 0 0 0 1.89 1.151c1.174 0 2.129-.955 2.129-2.13A2.131 2.131 0 0 0 21.327 0c-.89 0-1.654.55-1.97 1.329H3.321C1.764 1.329.543 2.51.543 4.019v17.156C.543 22.706 1.816 24 3.322 24h17.155c1.51 0 2.738-1.267 2.738-2.825V10.998c0-1.532-1.228-2.78-2.738-2.78H10.3c-1.553 0-2.866 1.274-2.866 2.78v3.198c0 1.484 1.286 2.691 2.866 2.691h3.554a2.132 2.132 0 0 0 1.972 1.329c1.174 0 2.129-.956 2.129-2.13s-.955-2.129-2.13-2.129a2.13 2.13 0 0 0-1.889 1.152H10.3c-.523 0-1.088-.349-1.088-.913v-3.198c0-.524.519-1 1.088-1h10.177c.538 0 .96.439.96 1v10.177c0 .567-.44 1.047-.96 1.047H3.322c-.533 0-1-.49-1-1.047V4.02c0-.52.43-.912 1-.912"/></svg>
+            <span>Gumroad</span>
+          </a>
+          <a href="https://www.youtube.com/channel/UCCotTqi6U3vu8QR5y6gVwtw">
+            <svg viewBox="0 0 576 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
+            <span>YouTube</span>
+          </a>
+          <a href="https://monitorlizards.itch.io/">
+            <svg viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M71.92 34.77C50.2 47.67 7.4 96.84 7 109.73v21.34c0 27.06 25.29 50.84 48.25 50.84 27.57 0 50.54-22.85 50.54-50 0 27.12 22.18 50 49.76 50s49-22.85 49-50c0 27.12 23.59 50 51.16 50h.5c27.57 0 51.16-22.85 51.16-50 0 27.12 21.47 50 49 50s49.76-22.85 49.76-50c0 27.12 23 50 50.54 50 23 0 48.25-23.78 48.25-50.84v-21.34c-.4-12.9-43.2-62.07-64.92-75C372.56 32.4 325.76 32 256 32S91.14 33.1 71.92 34.77zm132.32 134.39c-22 38.4-77.9 38.71-99.85.25-13.17 23.14-43.17 32.07-56 27.66-3.87 40.15-13.67 237.13 17.73 269.15 80 18.67 302.08 18.12 379.76 0 31.65-32.27 21.32-232 17.75-269.15-12.92 4.44-42.88-4.6-56-27.66-22 38.52-77.85 38.1-99.85-.24-7.1 12.49-23.05 28.94-51.76 28.94a57.54 57.54 0 0 1-51.75-28.94zm-41.58 53.77c16.47 0 31.09 0 49.22 19.78a436.91 436.91 0 0 1 88.18 0C318.22 223 332.85 223 349.31 223c52.33 0 65.22 77.53 83.87 144.45 17.26 62.15-5.52 63.67-33.95 63.73-42.15-1.57-65.49-32.18-65.49-62.79-39.25 6.43-101.93 8.79-155.55 0 0 30.61-23.34 61.22-65.49 62.79-28.42-.06-51.2-1.58-33.94-63.73 18.67-67 31.56-144.45 83.88-144.45zM256 270.79s-44.38 40.77-52.35 55.21l29-1.17v25.32c0 1.55 21.34.16 23.33.16 11.65.54 23.31 1 23.31-.16v-25.28l29 1.17c-8-14.48-52.35-55.24-52.35-55.24z"/></svg>
+            <span>itch.io</span>
+          </a>
+        </nav>
         <div class="intro-actions">
           <a class="primary-link" href="/projects/">Explore projects</a>
           <a class="egg-control" href="/experiments/egg/">
